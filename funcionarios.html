@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Equipe completa da MG Advocacia. Conheça sócios, advogados, estagiários e equipe administrativa." />
+  <meta name="robots" content="noindex, follow" />
+
+  <title>Equipe | MG Advocacia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="index.html#hero" class="logo" aria-label="MG Advocacia — início">
+        <img src="img/logo.png" alt="MG Advocacia" class="logo-img" width="320" height="80" decoding="async" fetchpriority="high" />
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav class="nav" id="menu-principal" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html#sobre">Sobre</a></li>
+          <li><a href="index.html#areas">Áreas</a></li>
+          <li><a href="index.html#socios">Sócios</a></li>
+          <li><a href="funcionarios.html">Equipe</a></li>
+          <li><a href="index.html#diferenciais">Diferenciais</a></li>
+          <li><a href="index.html#depoimentos">Clientes</a></li>
+          <li><a href="index.html#unidades">Unidades</a></li>
+          <li><a href="index.html#contato" class="nav-cta">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="hero hero-subpage" aria-labelledby="equipe-hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow reveal">MG Advocacia</p>
+        <h1 class="hero-title reveal reveal-delay-1" id="equipe-hero-title">
+          Equipe completa do escritório
+        </h1>
+        <p class="hero-subtitle reveal reveal-delay-2">
+          Conheça os profissionais que atuam ao lado dos sócios — do atendimento inicial ao acompanhamento dos processos.
+        </p>
+        <div class="hero-actions reveal reveal-delay-3">
+          <a href="index.html#socios" class="btn btn-ghost">Ver sócios principais</a>
+          <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado." class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-wa-link>
+            <i data-lucide="message-circle" class="icon" aria-hidden="true"></i>
+            Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipe — abas com funcionários (apenas aqui) -->
+    <section class="section equipe" id="equipe" aria-labelledby="equipe-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Quem faz o escritório</span>
+          <h2 class="section-title" id="equipe-title">Nossa equipe completa</h2>
+          <p class="section-lead">Cada colaborador com foto e função. Coloque as imagens na pasta <code class="inline-code">img/equipe/</code> com o nome indicado em cada card (ou altere o <code class="inline-code">src</code> no HTML). Se a foto não existir, aparece um placeholder.</p>
+        </div>
+
+        <div class="equipe-tabs reveal" data-tabs>
+          <div class="tablist" role="tablist" aria-label="Categorias da equipe">
+            <button type="button" class="tab-btn is-active" role="tab" id="tab-todos" aria-selected="true" aria-controls="panel-equipe" tabindex="0">
+              <i data-lucide="users" class="icon" aria-hidden="true"></i>
+              Todos os funcionários
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-advogados" aria-selected="false" aria-controls="panel-equipe" tabindex="-1">
+              <i data-lucide="scale" class="icon" aria-hidden="true"></i>
+              Advogados
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-admin" aria-selected="false" aria-controls="panel-equipe" tabindex="-1">
+              <i data-lucide="clipboard-list" class="icon" aria-hidden="true"></i>
+              Administrativo
+            </button>
+          </div>
+
+          <div class="tab-panels">
+            <div class="tab-panel is-active" role="tabpanel" id="panel-equipe" aria-labelledby="tab-todos">
+              <p class="tab-panel-intro">Fotos em formato quadrado (recomendado mín. 600×600 px). Arquivos JPG ou PNG.</p>
+              <div class="equipe-grid">
+                <article class="funcionario-card" data-setor="socio">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/marques.jpg" alt="Dr. Carlos Eduardo Marques" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Dr. Carlos Eduardo Marques</h3>
+                    <p class="funcionario-cargo">Sócio fundador</p>
+                    <p class="funcionario-extra">OAB/SP 123.456</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="socio">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/gameiro.jpg" alt="Dra. Ana Paula Gameiro" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror-null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Dra. Ana Paula Gameiro</h3>
+                    <p class="funcionario-cargo">Sócia fundadora</p>
+                    <p class="funcionario-extra">OAB/SP 234.567</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="advogado">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/oliveira.jpg" alt="Dr. Ricardo Oliveira" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Dr. Ricardo Oliveira</h3>
+                    <p class="funcionario-cargo">Advogado associado</p>
+                    <p class="funcionario-extra">OAB/SP 345.678</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="advogado">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/lima.jpg" alt="Dra. Fernanda Lima" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Dra. Fernanda Lima</h3>
+                    <p class="funcionario-cargo">Advogada associada</p>
+                    <p class="funcionario-extra">OAB/SP 456.789</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="advogado">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/mendes.jpg" alt="Dr. Paulo Mendes" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Dr. Paulo Mendes</h3>
+                    <p class="funcionario-cargo">Advogado associado</p>
+                    <p class="funcionario-extra">OAB/SP 567.890</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="advogado">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/costa.jpg" alt="Dra. Juliana Costa" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Dra. Juliana Costa</h3>
+                    <p class="funcionario-cargo">Advogada associada</p>
+                    <p class="funcionario-extra">OAB/SP 678.901</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="estagiario">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/almeida.jpg" alt="Lucas Almeida" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Lucas Almeida</h3>
+                    <p class="funcionario-cargo">Estagiário de direito</p>
+                    <p class="funcionario-extra">OAB/SP (estágio)</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="estagiario">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/souza.jpg" alt="Beatriz Souza" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Beatriz Souza</h3>
+                    <p class="funcionario-cargo">Estagiária de direito</p>
+                    <p class="funcionario-extra">OAB/SP (estágio)</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="admin">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/ferreira.jpg" alt="Mariana Ferreira" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Mariana Ferreira</h3>
+                    <p class="funcionario-cargo">Gerente administrativa</p>
+                    <p class="funcionario-extra">Gestão</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="admin">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/rocha.jpg" alt="Thiago Rocha" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Thiago Rocha</h3>
+                    <p class="funcionario-cargo">Financeiro</p>
+                    <p class="funcionario-extra">Financeiro</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="admin">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/gomes.jpg" alt="Patrícia Gomes" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Patrícia Gomes</h3>
+                    <p class="funcionario-cargo">Recepção</p>
+                    <p class="funcionario-extra">Atendimento</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="admin">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/dias.jpg" alt="Rafael Dias" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Rafael Dias</h3>
+                    <p class="funcionario-cargo">TI / suporte</p>
+                    <p class="funcionario-extra">Tecnologia</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="admin">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/nunes.jpg" alt="Camila Nunes" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Camila Nunes</h3>
+                    <p class="funcionario-cargo">Assistente jurídica</p>
+                    <p class="funcionario-extra">Jurídico</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="admin">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/cardoso.jpg" alt="André Cardoso" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">André Cardoso</h3>
+                    <p class="funcionario-cargo">Mensageiro</p>
+                    <p class="funcionario-extra">Logística</p>
+                  </div>
+                </article>
+                <article class="funcionario-card" data-setor="admin">
+                  <div class="funcionario-foto-wrap">
+                    <img class="funcionario-foto" src="img/equipe/martins.jpg" alt="Letícia Martins" width="400" height="400" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/equipe/placeholder.png';" />
+                  </div>
+                  <div class="funcionario-info">
+                    <h3 class="funcionario-nome">Letícia Martins</h3>
+                    <p class="funcionario-cargo">Recursos humanos</p>
+                    <p class="funcionario-extra">RH</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="img/logo.png" alt="" class="footer-logo" width="320" height="80" decoding="async" fetchpriority="low" />
+        <span class="visually-hidden">MG Advocacia</span>
+      </div>
+      <p class="footer-copy">© <span id="ano-atual"></span> MG Advocacia. Todos os direitos reservados.</p>
+      <p class="footer-oab">Inscrição OAB/SP nº X.XXX (exemplo — substitua pelo número real).</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20vim%20pelo%20site." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp" data-wa-link title="WhatsApp">
+    <i data-lucide="message-circle" class="icon" aria-hidden="true"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
+
